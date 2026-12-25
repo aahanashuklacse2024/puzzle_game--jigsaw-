@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jigsaw Puzzle</title>
+<meta name="claude:search" content="A jigsaw puzzle game. Pick a built-in picture or upload a photo, choose a piece count, and drag interlocking pieces onto the board. Dark green felt table look with timer, moves and best times.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Jigsaw Puzzle</h1>
+  <div class="bar">
+    <select id="pic" aria-label="Picture"><option value="0">Sunset</option><option value="1">Bubbles</option><option value="2">Stripes</option></select>
+    <label class="btn">Upload photo<input type="file" id="file" accept="image/*"></label>
+    <select id="size" aria-label="Difficulty"><option value="3">9 pieces</option><option value="4" selected>16 pieces</option><option value="6">36 pieces</option><option value="8">64 pieces</option></select>
+    <button id="new">New game</button><button id="hint">Hint</button><button id="peek">Preview</button><button id="mute">Sound on</button>
+  </div>
+  <p id="stats"></p>
+</header>
+<canvas id="c"></canvas>
+<div id="win" role="dialog" aria-label="Puzzle solved"><strong>Puzzle solved!</strong><span id="result"></span><button id="again">Play again</button></div>
+<script src="script.js"></script>
+</body>
+</html>
